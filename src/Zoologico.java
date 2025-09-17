@@ -13,13 +13,13 @@ public class Zoologico {
         return animales;
     }
 
-    public void mostrarSonidos(ArrayList<Animal> animales) {
+    public void mostrarSonidos() {
         for (Animal a : animales) {
             a.hacerSonido();
         }
     }
 
-    public void mostrarHabilidad(ArrayList<Animal> animales) {
+    public void mostrarHabilidad() {
         for (Animal a : animales) {
             if(a instanceof Delfin)
                 System.out.println("Nado lo más de bueno");
